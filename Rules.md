@@ -1,19 +1,4 @@
-<!-- saved from url=(0045)http://en.wikipedia.org/wiki/Gong_Zhu#Scoring -->
-<html lang="en" dir="ltr" class="client-js ve-not-available"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<meta charset="UTF-8">
-<meta name="generator" content="MediaWiki 1.25wmf13">
-<link rel="alternate" href="android-app://org.wikipedia/http/en.m.wikipedia.org/wiki/Gong_Zhu">
-<link rel="alternate" type="application/x-wiki" title="Edit this page" href="http://en.wikipedia.org/w/index.php?title=Gong_Zhu&action=edit">
-<link rel="edit" title="Edit this page" href="http://en.wikipedia.org/w/index.php?title=Gong_Zhu&action=edit">
-<link rel="apple-touch-icon" href="http://bits.wikimedia.org/apple-touch/wikipedia.png">
-<link rel="shortcut icon" href="http://bits.wikimedia.org/favicon/wikipedia.ico">
-<link rel="search" type="application/opensearchdescription+xml" href="http://en.wikipedia.org/w/opensearch_desc.php" title="Wikipedia (en)">
-<link rel="EditURI" type="application/rsd+xml" href="http://en.wikipedia.org/w/api.php?action=rsd">
-<link rel="alternate" hreflang="x-default" href="http://en.wikipedia.org/wiki/Gong_Zhu">
-<link rel="copyright" href="http://creativecommons.org/licenses/by-sa/3.0/">
-<link rel="alternate" type="application/atom+xml" title="Wikipedia Atom feed" href="http://en.wikipedia.org/w/index.php?title=Special:RecentChanges&feed=atom">
-<link rel="canonical" href="http://en.wikipedia.org/wiki/Gong_Zhu">
-</head>
+
 <body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Gong_Zhu skin-vector action-view vector-animateLayout">
 		<div id="mw-page-base" class="noprint"></div>
 		<div id="mw-head-base" class="noprint"></div>
