@@ -1,4 +1,3 @@
-
 <body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Gong_Zhu skin-vector action-view vector-animateLayout">
 		<div id="mw-page-base" class="noprint"></div>
 		<div id="mw-head-base" class="noprint"></div>
