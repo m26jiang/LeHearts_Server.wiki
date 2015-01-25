@@ -1,3 +1,4 @@
+<p>
 Instructions for running local server.
 
 1. Install Java 7/8
@@ -43,3 +44,4 @@ Add Tomcat Apache 7.0 Server and Add resources LeHearts_Server
 Start the Server!
 
 6. If there is an error with Index.jsp, DELETE it and RE-RUN 
+<p>
