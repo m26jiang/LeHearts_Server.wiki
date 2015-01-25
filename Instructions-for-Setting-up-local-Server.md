@@ -1,7 +1,7 @@
 <p>
 Instructions for running local server.
 
-1. Install Java 7/8
+A. Install Java 7/8
 
 sudo apt-get install default-jre
 sudo apt-get install default-jdk
@@ -17,13 +17,13 @@ JAVA_HOME="YOUR_PATH"
 source /etc/environment
 echo $JAVA_HOME
 
-2. Install Eclipse (standard for java EE developers)
+B. Install Eclipse (standard for java EE developers)
 
 download and unzip, run
 
-3. Pull Repo from https://github.com/m26jiang/LeHearts_Server.git
+C. Pull Repo from https://github.com/m26jiang/LeHearts_Server.git
 
-4. Add repo to eclipse + install tomcat apache
+D. Add repo to eclipse + install tomcat apache
 
 Add new “Dynamic Web Project”
 
@@ -35,7 +35,7 @@ For project name, type: LeHearts_Server
 
 Copy the REPO directory into the WORKSPACE
 
-5. Setup Server
+E. Setup Server
 
 Go to the Servers tab near the bottom (or use new -> other -> server)
 
@@ -43,5 +43,5 @@ Add Tomcat Apache 7.0 Server and Add resources LeHearts_Server
 
 Start the Server!
 
-6. If there is an error with Index.jsp, DELETE it and RE-RUN 
+F. If there is an error with Index.jsp, DELETE it and RE-RUN 
 <p>
